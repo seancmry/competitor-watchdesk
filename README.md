@@ -68,3 +68,7 @@ python scripts/make_lab_pdf.py
 | `out/diff-*.json` | The report for that run. |
 
 Each row is `new`, `changed`, or `unchanged`. Details are in `VARIABLE_SCHEMA.md`.
+
+## License
+
+MIT. See `LICENSE`.
