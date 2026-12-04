@@ -1,5 +1,7 @@
 # Watch desk
 
+**What this is:** a *change detector* for competitor careers, pricing, and changelogs — not a publish gate. Baseline → compare → short diff report.
+
 It watches the pages listed in `targets.yml`, saves a snapshot, and compares the next look to that snapshot. The snapshot is the title, the headings, and a short excerpt. An unchanged page stays quiet. A material change is written into a short report: what was added, what was removed, and one line on what moved.
 
 A saved sample stands in for the live web, so you can run it with no account. The sample targets are n8n Careers, Linear Changelog, and Personio Careers.
